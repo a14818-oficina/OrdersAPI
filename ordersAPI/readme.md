@@ -4,7 +4,7 @@ pip install fastapi uvicorn sqlalchemy passlib[crypt] python-jose[cryptography] 
 # Executar a aplicaçao 
 uvicorn main:app --reload
 
-# Modulo para migrarclasses para a base de dados 
+# Modulo para migrar classes para a base de dados 
 pip install alembic
 alembic init alembic
 
@@ -24,3 +24,7 @@ alembic revision --autogenerate -m "nome_migracao"
 
 # Executar a migracao
 alembic upgrade head
+
+# Dependencia
+# É uma funçao que retorna um valor que vai ser passada como parametro
+# para outra funçao 
